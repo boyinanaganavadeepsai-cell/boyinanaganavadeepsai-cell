@@ -6,6 +6,8 @@ Third year · He/Him · Tekkali, Andhra Pradesh, India
 
 Learning in public — data analytics, machine learning and software development.
 
+[![Live app](https://img.shields.io/badge/Live_app-workora--dashboard.streamlit.app-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://workora-dashboard.streamlit.app/)
+
 ---
 
 ## About me
@@ -50,7 +52,7 @@ Learning in public — data analytics, machine learning and software development
 
 | Project | What it is | Built with |
 |---|---|---|
-| [**Workora Dashboard**](https://github.com/boyinanaganavadeepsai-cell/workora-dashboard) | A five-page interactive analytics dashboard — acquisition and engagement, regional demand, retention and a checkout A/B experiment, plus a data-notes page documenting every cleaning decision | Python, Streamlit, Pandas |
+| [**Workora Dashboard**](https://github.com/boyinanaganavadeepsai-cell/workora-dashboard) · [**Live app**](https://workora-dashboard.streamlit.app/) | A five-page interactive analytics dashboard — acquisition and engagement, regional demand, retention and a checkout A/B experiment, plus a data-notes page documenting every cleaning decision | Python, Streamlit, Pandas |
 | **Web Traffic Analytics** | Data analytics virtual internship project with Workora — 900 sessions, 12 columns, KPIs on bounce rate, session duration and the registration funnel | Python, Pandas, NumPy, Matplotlib, Seaborn |
 | **Suspicious Activity Recognition** | Individual hands-on AI/ML project on video-based activity classification, built during the Science and Translational Research Workshop at IIT Kharagpur | Python, ML |
 
