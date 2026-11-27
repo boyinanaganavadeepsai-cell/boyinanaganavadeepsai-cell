@@ -28,7 +28,8 @@ I am a student and an intern, not a specialist. Everything below is work I can s
 
 A virtual internship of eight tasks. Tasks 1–5 and 7 are complete and verified, each scored 95/100
 on the Workora review dashboard. Task 6, the interactive dashboard, was submitted and is awaiting
-review; Task 8, the predictive churn model, is the final task and is being submitted now.
+review. Task 8, the predictive churn model, has not been started yet — the dataset and approach are
+prepared, and it is next.
 
 Each project below states its method, its numbers and — where it applies — what the data could not
 support. Task 1 is not described here.
@@ -99,17 +100,16 @@ significance test could not tell you on its own.
 `SciPy` · `statistics`
 
 ### Task 8 — Predictive Churn Analysis
-*Final task, submitted*
-A reproducible scikit-learn pipeline: One-Hot encoding and MinMax scaling inside a `Pipeline`, a
-stratified 80/20 split, three models compared. Random Forest performed best at **ROC-AUC 0.687**
-(precision 0.579, recall 0.657, F1 0.615); Logistic Regression at 0.681 and Decision Tree at 0.658
-were statistically indistinguishable from it.
+*Not yet started — dataset and approach prepared*
 
-Per-customer churn probabilities were exported in Low / Medium / High risk bands, which separated
-customers sharply — 3.6%, 31.8% and 80.1% actual churn. Top drivers: late payments, contract type
-and tenure.
+The final task. The plan is a reproducible classification pipeline: One-Hot encoding and MinMax
+scaling inside a scikit-learn `Pipeline`, a stratified 80/20 split, and three models compared, with
+per-customer churn probabilities exported in Low / Medium / High risk bands.
 
-`scikit-learn` · `pandas` · `NumPy`
+There are no results for this task yet, and this section will stay that way until the model is
+built and scored.
+
+`scikit-learn` · `pandas` · `NumPy` *(planned)*
 
 ---
 
