@@ -26,10 +26,9 @@ I am a student and an intern, not a specialist. Everything below is work I can s
 
 ## Workora Data Analytics internship
 
-A virtual internship of eight tasks. Tasks 1–5 and 7 are complete and verified, each scored 95/100
-on the Workora review dashboard. Task 6, the interactive dashboard, was submitted and is awaiting
-review. Task 8, the predictive churn model, has not been started yet — the dataset and approach are
-prepared, and it is next.
+A virtual internship of eight tasks. Tasks 1–6 and 7 are complete and verified, each scored 95/100
+on the Workora review dashboard. Task 8, the predictive churn model, has not been started yet — the
+dataset and approach are prepared, and it is next.
 
 Each project below states its method, its numbers and — where it applies — what the data could not
 support. Task 1 is not described here.
@@ -75,7 +74,7 @@ as stated proxies — recorded in the report rather than glossed over.
 `pandas` · `Matplotlib` · `GeoJSON`
 
 ### Task 6 — Interactive Dashboard — [live app](https://workora-dashboard.streamlit.app/)
-*Submitted, awaiting review*
+*Verified — 95/100*
 A five-page Streamlit dashboard over four synthetic datasets: acquisition and engagement,
 regional demand with a map, customer retention, and a checkout experiment — plus a data-notes
 page that publishes the live cleaning log.
