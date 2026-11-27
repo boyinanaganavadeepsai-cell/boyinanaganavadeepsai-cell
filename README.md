@@ -1,6 +1,9 @@
-# Hi, I'm Boyina Naga Navadweep Sai 👋
+# Hi, I'm Boyina Naga Navadeep Sai 👋
 
-**Third-year B.Tech student in Data Science at Acharya Nagarjuna University (ANU)**
+**B.Tech Data Science student at Acharya Nagarjuna University (ANU) · AI & Machine Learning enthusiast**
+
+Third year · He/Him · Tekkali, Andhra Pradesh, India
+
 Learning in public — data analytics, machine learning and software development.
 
 I build small, end-to-end projects: take a dataset, clean it, analyse it, and ship
@@ -11,8 +14,9 @@ while getting comfortable with Git and GitHub workflows.
 
 ## About me
 
-- 🎓 B.Tech Data Science, 3rd year — Acharya Nagarjuna University
-- 📊 Interested in Data Science, AI/ML and software development
+- 🎓 B.Tech Data Science, 3rd year — Acharya Nagarjuna University (ANU)
+- 📍 Tekkali, Andhra Pradesh, India
+- 📊 AI & Machine Learning enthusiast, with an interest in software development
 - 🧪 Learning by doing: hands-on projects, internships, structured practice
 - 🌱 Right now: strengthening Python for data work, ML fundamentals, and version control
 - 💬 I value problem-solving, teamwork, communication, consistency and continuous learning
@@ -71,7 +75,7 @@ while getting comfortable with Git and GitHub workflows.
 
 <p>
   <a href="https://github.com/boyinanaganavadeepsai-cell"><img src="https://img.shields.io/badge/GitHub-boyinanaganavadeepsai--cell-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/boyina-naga-navadeep-sai-0089a6355"><img src="https://img.shields.io/badge/LinkedIn-Boyina_Naga_Navadweep_Sai-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/boyina-naga-navadeep-sai-0089a6355"><img src="https://img.shields.io/badge/LinkedIn-Boyina_Naga_Navadeep_Sai-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:boyinanaganavadeepsai@gmail.com"><img src="https://img.shields.io/badge/Email-boyinanaganavadeepsai%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
