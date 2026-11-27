@@ -6,19 +6,16 @@ Third year · He/Him · Tekkali, Andhra Pradesh, India
 
 Learning in public — data analytics, machine learning and software development.
 
-I build small, end-to-end projects: take a dataset, clean it, analyse it, and ship
-something a person can actually click through. Currently going deeper into AI/ML
-while getting comfortable with Git and GitHub workflows.
-
 ---
 
 ## About me
 
 - 🎓 B.Tech Data Science, 3rd year — Acharya Nagarjuna University (ANU)
 - 📍 Tekkali, Andhra Pradesh, India
-- 📊 AI & Machine Learning enthusiast, with an interest in software development
-- 🧪 Learning by doing: hands-on projects, internships, structured practice
-- 🌱 Right now: strengthening Python for data work, ML fundamentals, and version control
+- 📊 AI & Machine Learning enthusiast, interested in data analytics and software development
+- 🧪 Learning by doing: hands-on projects, internships and structured courses
+- 🌱 Right now: large language models, ML fundamentals and Git workflows
+- 🤝 NSS volunteer — community service and civic duty alongside coursework
 - 💬 I value problem-solving, teamwork, communication, consistency and continuous learning
 - 🎯 Looking for internships and early-career opportunities in Data Science / AI-ML
 
@@ -37,6 +34,7 @@ while getting comfortable with Git and GitHub workflows.
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
 **Tools**
 
@@ -53,8 +51,29 @@ while getting comfortable with Git and GitHub workflows.
 | Project | What it is | Built with |
 |---|---|---|
 | [**Workora Dashboard**](https://github.com/boyinanaganavadeepsai-cell/workora-dashboard) | A five-page interactive analytics dashboard — acquisition and engagement, regional demand, retention and a checkout A/B experiment, plus a data-notes page documenting every cleaning decision | Python, Streamlit, Pandas |
-| **Web Traffic Analysis** | Data analytics internship project with Workora — traffic patterns and engagement metrics from session-level web data | Python, Pandas, Matplotlib |
-| **Suspicious Activity Recognition** | AI/ML project on video-based activity classification, explored during a technical workshop at IIT Kharagpur | Python, ML |
+| **Web Traffic & Churn Analysis** | Data analytics internship project with Workora — data cleaning, structural validation, customer churn analysis and web traffic analytics | Python, Pandas, Matplotlib |
+| **Suspicious Activity Recognition** | Individual hands-on AI/ML project on video-based activity classification, built during the Science and Translational Research Workshop at IIT Kharagpur | Python, ML |
+
+---
+
+## Certifications & learning
+
+| Course | Detail |
+|---|---|
+| **Introduction to Large Language Models (LLMs)** | NPTEL, 12-week course offered by IIT Madras — Elite Certificate |
+| **Science and Translational Research Workshop** | IIT Kharagpur — research methodology, model development and practical implementation |
+
+---
+
+## Beyond code
+
+**National Service Scheme (NSS) volunteer**
+
+- Completed a 7-day NSS camp — community service and volunteer activities.
+- Served as an NSS volunteer during the 2nd Ordinary Elections of the Mangalagiri-Tadepalli
+  Municipal Corporation on 26 November 2026, managing the approach road at Mandal Parishad
+  Upper Primary School, Kunchaanapalli, Kolanukonda — guiding voters and coordinating crowd
+  movement with five other volunteers.
 
 ---
 
