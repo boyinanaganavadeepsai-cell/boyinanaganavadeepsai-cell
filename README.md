@@ -124,7 +124,7 @@ classification, built during the Science and Translational Research Workshop at 
 
 | Course | Detail |
 |---|---|
-| **Introduction to Large Language Models (LLMs)** | NPTEL, 12-week course offered by IIT Madras — Elite Certificate |
+| **Introduction to Large Language Models (LLMs)** | NPTEL, 12-week course offered by IIT Madras (Jul–Oct 2026) — Elite Certificate, 4 credits · [verify](https://nptel.ac.in/verify/NOC-8P6Q-XWK1-QYK3Z) |
 | **Science and Translational Research Workshop** | IIT Kharagpur — research methodology, model development and practical implementation |
 
 ---
