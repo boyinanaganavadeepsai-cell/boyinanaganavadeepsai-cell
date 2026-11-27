@@ -26,11 +26,14 @@ I am a student and an intern, not a specialist. Everything below is work I can s
 
 ## Workora Data Analytics internship
 
-A virtual internship of eight tasks. Seven are complete and passed, each scored 95/100 on the
-Workora dashboard; the eighth is submitted. Each project below states its method, its numbers and
-— where it applies — what the data could not support.
+A virtual internship of eight tasks. Tasks 1–5 and 7 are complete and verified, each scored 95/100
+on the Workora review dashboard. Task 6, the interactive dashboard, was submitted and is awaiting
+review; Task 8, the predictive churn model, is the final task and is being submitted now.
 
-### 1. Data Cleaning & Structural Validation
+Each project below states its method, its numbers and — where it applies — what the data could not
+support. Task 1 is not described here.
+
+### Task 2 — Data Cleaning & Structural Validation
 Cleaned a deliberately messy customer dataset: duplicate removal, missing-value handling with
 written reasoning, date and categorical standardisation, and data-type validation. The main
 judgement call was imputing missing `TotalCharges` from `MonthlyCharges × Tenure` rather than
@@ -38,14 +41,14 @@ dropping rows, so the churn rate would not be biased by the customers removed.
 
 `Python` · `pandas`
 
-### 2. Customer Churn Analysis
+### Task 3 — Customer Churn Analysis
 Calculated the baseline churn rate, customer lifetime value (CLV), MRR loss, and churn broken
 down by contract type, tenure and payment method — delivered as a PDF analytics report with
 visualisations and recommendations rather than a notebook.
 
 `pandas` · `Matplotlib` · `ReportLab`
 
-### 3. Web Traffic Analytics
+### Task 4 — Web Traffic Analytics
 900 website sessions across 6 traffic sources and 6 landing pages, delivered as a 12-page PDF
 dashboard: bounce rate 4.89%, average session duration 243.49 s, pageviews per session 3.45, and
 a registration funnel of 900 sessions → 277 starts → 166 completions (18.44% conversion, 59.93%
@@ -59,7 +62,7 @@ Mobile converted 17.54% against desktop 21.84%, and the gap sat almost entirely 
 
 `pandas` · `Matplotlib` · `ReportLab`
 
-### 4. Geospatial Market Analysis
+### Task 5 — Geospatial Data Analysis
 Mapped 400 regional market records across 10 Indian cities and 9 states against a real India
 boundary GeoJSON: a state-level choropleth and a city bubble map. Engineered a weighted
 Underserved Opportunity Score from demand, competition, conversion, acquisition cost and income.
@@ -70,7 +73,8 @@ as stated proxies — recorded in the report rather than glossed over.
 
 `pandas` · `Matplotlib` · `GeoJSON`
 
-### 5. Interactive Dashboard — [live app](https://workora-dashboard.streamlit.app/)
+### Task 6 — Interactive Dashboard — [live app](https://workora-dashboard.streamlit.app/)
+*Submitted, awaiting review*
 A five-page Streamlit dashboard over four synthetic datasets: acquisition and engagement,
 regional demand with a map, customer retention, and a checkout experiment — plus a data-notes
 page that publishes the live cleaning log.
@@ -80,7 +84,7 @@ source dataset instead. Deployed free on Streamlit Community Cloud.
 
 `Streamlit` · `Plotly` · `pandas`
 
-### 6. A/B Testing & Hypothesis Testing
+### Task 7 — A/B Testing & Hypothesis Testing
 Designed and analysed a checkout experiment with 1,200 visitors, 600 per arm. Control converted
 9.50%, the variant 11.83% — +2.33 percentage points, +24.6% relative.
 
@@ -94,7 +98,8 @@ significance test could not tell you on its own.
 
 `SciPy` · `statistics`
 
-### 7. Predictive Churn Analysis
+### Task 8 — Predictive Churn Analysis
+*Final task, submitted*
 A reproducible scikit-learn pipeline: One-Hot encoding and MinMax scaling inside a `Pipeline`, a
 stratified 80/20 split, three models compared. Random Forest performed best at **ROC-AUC 0.687**
 (precision 0.579, recall 0.657, F1 0.615); Logistic Regression at 0.681 and Decision Tree at 0.658
