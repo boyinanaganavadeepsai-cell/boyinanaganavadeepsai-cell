@@ -51,8 +51,31 @@ Learning in public — data analytics, machine learning and software development
 | Project | What it is | Built with |
 |---|---|---|
 | [**Workora Dashboard**](https://github.com/boyinanaganavadeepsai-cell/workora-dashboard) | A five-page interactive analytics dashboard — acquisition and engagement, regional demand, retention and a checkout A/B experiment, plus a data-notes page documenting every cleaning decision | Python, Streamlit, Pandas |
-| **Web Traffic & Churn Analysis** | Data analytics internship project with Workora — data cleaning, structural validation, customer churn analysis and web traffic analytics | Python, Pandas, Matplotlib |
+| **Web Traffic Analytics** | Data analytics virtual internship project with Workora — 900 sessions, 12 columns, KPIs on bounce rate, session duration and the registration funnel | Python, Pandas, NumPy, Matplotlib, Seaborn |
 | **Suspicious Activity Recognition** | Individual hands-on AI/ML project on video-based activity classification, built during the Science and Translational Research Workshop at IIT Kharagpur | Python, ML |
+
+### Web Traffic Analytics — Workora internship
+
+900 sessions × 12 columns · 1 January – 28 August 2026 · no missing values, no duplicate records
+
+| Metric | Value |
+|---|---|
+| Total sessions | 900 |
+| Total pageviews | 3,108 |
+| Bounced sessions | 44 |
+| Bounce rate | 4.89% |
+| Average session duration | 243.49 seconds |
+| Average pageviews per session | 3.45 |
+| Registration starts | 277 (30.78%) |
+| Completed registrations | 166 (18.44%) |
+| Completion rate among starters | 59.93% |
+
+The analysis also covers traffic sources, landing pages, device categories and regional patterns.
+
+**What the data cannot tell us.** The dataset records landing pages but not the full sequence of
+pages visited, so the exact page where a visitor abandons their journey cannot be identified.
+With no unique user ID, pageviews are read at session level rather than as unique-user
+behaviour. An accurate analysis states what the data cannot support, not only what it can.
 
 ---
 
