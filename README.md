@@ -12,9 +12,9 @@ Third year · He/Him · Tekkali, Andhra Pradesh, India
 ## About me
 
 - 🎓 Third-year B.Tech Data Science student at Acharya Nagarjuna University (ANU)
-- 📊 Data analytics intern at Workora — seven project tasks completed, from data cleaning to a
-  deployed dashboard and a churn model
-- 🧪 I work end to end: clean the data, document every decision, analyse, then ship something
+- 📊 Data analytics intern at Workora — all eight internship tasks completed, seven verified
+  at 95/100, the final one awaiting review
+- 🧪 I work end to end: clean the data, document every decision, analyse it, then ship something
   that runs
 - 🌱 Currently going deeper into statistics for experiments and applied machine learning
 - 🎯 Looking for data analytics / data science internships where the work can be checked, not
@@ -26,9 +26,8 @@ I am a student and an intern, not a specialist. Everything below is work I can s
 
 ## Workora Data Analytics internship
 
-A virtual internship of eight tasks. Tasks 1–6 and 7 are complete and verified, each scored 95/100
-on the Workora review dashboard. Task 8, the predictive churn model, has not been started yet — the
-dataset and approach are prepared, and it is next.
+A virtual internship of eight tasks. Tasks 1–7 are complete and verified, each scored 95/100 on
+the Workora review dashboard. Task 8, the predictive churn model, is submitted and awaiting review.
 
 Each project below states its method, its numbers and — where it applies — what the data could not
 support. Task 1 is not described here.
@@ -73,14 +72,13 @@ as stated proxies — recorded in the report rather than glossed over.
 
 `pandas` · `Matplotlib` · `GeoJSON`
 
-### Task 6 — Interactive Dashboard — [live app](https://workora-dashboard.streamlit.app/)
-*Verified — 95/100*
+### Task 6 — Interactive Dashboard · [live app](https://workora-dashboard.streamlit.app/) · [repo](https://github.com/boyinanaganavadeepsai-cell/workora-dashboard)
 A five-page Streamlit dashboard over four synthetic datasets: acquisition and engagement,
 regional demand with a map, customer retention, and a checkout experiment — plus a data-notes
 page that publishes the live cleaning log.
 
 The four datasets share no key, so they are deliberately **not** joined; each KPI card names its
-source dataset instead. Deployed free on Streamlit Community Cloud.
+source dataset instead. Deployed free on Streamlit Community Cloud. **Verified at 95/100.**
 
 `Streamlit` · `Plotly` · `pandas`
 
@@ -98,17 +96,37 @@ significance test could not tell you on its own.
 
 `SciPy` · `statistics`
 
-### Task 8 — Predictive Churn Analysis
-*Not yet started — dataset and approach prepared*
+### Task 8 — Predictive Churn Analysis · [repo](https://github.com/boyinanaganavadeepsai-cell/workora-churn-model)
+A reproducible scikit-learn pipeline: One-Hot encoding and MinMax scaling inside a
+`ColumnTransformer` within a `Pipeline`, a stratified 80/20 split, and three models compared with
+balanced class weights. Encoding and scaling are fitted on training rows only, so test information
+cannot leak in.
 
-The final task. The plan is a reproducible classification pipeline: One-Hot encoding and MinMax
-scaling inside a scikit-learn `Pipeline`, a stratified 80/20 split, and three models compared, with
-per-customer churn probabilities exported in Low / Medium / High risk bands.
+| Model | Precision | Recall | F1 | ROC-AUC |
+|---|---|---|---|---|
+| **Logistic Regression** | 0.573 | 0.701 | 0.631 | **0.681** |
+| Random Forest | 0.597 | 0.642 | 0.619 | 0.679 |
+| Decision Tree | 0.538 | 0.731 | 0.620 | 0.658 |
 
-There are no results for this task yet, and this section will stay that way until the model is
-built and scored.
+Random Forest was within two thousandths of Logistic Regression and the cross-validated scores
+overlap within one standard deviation, so the simpler interpretable model was chosen. The model
+reaches 65.6% accuracy against a 58.1% "nobody churns" baseline.
 
-`scikit-learn` · `pandas` · `NumPy` *(planned)*
+Per-customer probabilities were exported in Low / Medium / High risk bands that separated
+customers sharply — **16.1%, 38.0% and 63.1% actual churn**. Top drivers: late payments, contract
+type and tenure. The notebook is self-contained with the dataset embedded, so it runs top to
+bottom with one click.
+
+`scikit-learn` · `pandas` · `NumPy` · `Jupyter Notebook`
+
+---
+
+## Repositories
+
+| Repo | What's in it |
+|---|---|
+| [**workora-dashboard**](https://github.com/boyinanaganavadeepsai-cell/workora-dashboard) | The Streamlit app, data preparation scripts and four synthetic datasets — [live here](https://workora-dashboard.streamlit.app/) |
+| [**workora-churn-model**](https://github.com/boyinanaganavadeepsai-cell/workora-churn-model) | Self-contained notebook, a 9-page PDF report, and the exported per-customer risk scores |
 
 ---
 
